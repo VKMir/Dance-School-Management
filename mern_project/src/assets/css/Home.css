@@ -1,0 +1,27 @@
+/* Home.css */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url('../images/studio.png') center/cover no-repeat;
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding-top: 64px; /* Account for fixed navbar */
+}
+
+.navbar {
+  transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 0.5rem 0;
+}
+
+.achievement-item {
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Add any other custom styles that aren't handled by Material-UI */

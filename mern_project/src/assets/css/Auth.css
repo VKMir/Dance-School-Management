@@ -1,0 +1,72 @@
+.auth-page {
+    font-family: 'Poppins', sans-serif;
+    background: url("../images/studio.png") no-repeat center center/cover;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    image-rendering: high-quality;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.auth-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 350px;
+    text-align: center;
+}
+
+.auth-container h2 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.form-control {
+    border-radius: 25px;
+    padding: 10px;
+}
+
+.btn-custom {
+    background: linear-gradient(45deg, #ff4081, #ff6f61);
+    color: white;
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 1rem;
+    width: 100%;
+    transition: 0.3s ease-in-out;
+    border: none;
+}
+
+.btn-custom:hover {
+    background: linear-gradient(45deg, #ff6f61, #ff4081);
+    transform: scale(1.05);
+}
+
+.auth-links {
+    margin-top: 15px;
+}
+
+.auth-links a {
+    color: #ff4081;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+.text-danger {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.8rem;
+}
+
+.is-invalid {
+    border-color: #dc3545;
+}
